@@ -127,26 +127,31 @@ function App() {
                 icon: Zap,
                 title: 'Electrical Installations',
                 description: 'Complete electrical installations for residential and commercial properties with certified expertise.',
+                image: '/images/canopy6.jpg',
               },
               {
                 icon: Wrench,
                 title: 'Maintenance & Repairs',
                 description: 'Fast and reliable electrical maintenance and repair services to keep your systems running smoothly.',
+                image: '/images/canopy11.jpg',
               },
               {
                 icon: Building2,
                 title: 'Commercial & Industrial Wiring',
                 description: 'Specialized wiring solutions for commercial and industrial facilities with safety standards.',
+                image: '/images/canopy9.jpg',
               },
               {
                 icon: Tent,
                 title: 'Canopy Installation',
                 description: 'Professional canopy installation services for outdoor spaces and parking areas.',
+                image: '/images/canopy8.jpg',
               },
               {
                 icon: Sun,
                 title: 'Solar Panel Cleaning',
                 description: 'Expert solar panel cleaning to maintain optimal efficiency and energy production.',
+                image: '/images/canopy7.jpg',
               },
             ].map((service, index) => (
               <div
@@ -155,7 +160,7 @@ function App() {
               >
                 <div className="h-48 overflow-hidden">
                   <img
-                    src="/images/canopy6.jpg"
+                    src={service.image}
                     alt={service.title}
                     className="w-full h-full object-cover"
                   />
@@ -208,7 +213,7 @@ function App() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {['/images/canopy1.jpg', '/images/canopy2.jpg', '/images/canopy3.jpg',
-              '/images/canopy4.jpg', '/images/canopy5.jpg', '/images/canopy6.jpg', 
+              '/images/canopy4.jpg', '/images/canopy5.jpg', '/images/canopy6.jpg',
               '/images/canopy8.jpg', '/images/canopy9.jpg','/images/canopy10.jpg',
               '/images/canopy11.jpg', '/images/canopy12.jpg','/images/canopy13.jpg',
                '/images/canopy14.jpg', '/images/canopy15.jpg'].map((img, index) => (
@@ -221,9 +226,6 @@ function App() {
                   alt={`Project ${index + 1}`}
                   className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-300"
                 />
-                <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                  <p className="text-white font-semibold text-lg">Project {index + 1}</p>
-                </div>
               </div>
             ))}
           </div>
@@ -260,15 +262,33 @@ function App() {
                 </div>
               </div>
 
-              <div className="pt-6">
+              <div className="pt-6 flex gap-4">
                 <a
-                  href="https://wa.me/27677778179"
+                  href="https://wa.me/27662222656"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center space-x-2 px-6 py-3 bg-green-600 text-white rounded-lg font-medium hover:bg-green-700 transition-all transform hover:scale-105"
+                  className="w-12 h-12 bg-white rounded-full flex items-center justify-center
+                             border border-gray-300 hover:bg-gray-100
+                             transition-all duration-300 group"
+                  aria-label="Chat with us on WhatsApp"
                 >
-                  <MessageCircle className="h-5 w-5" />
-                  <span>WhatsApp Us</span>
+                  <img
+                    src="/whatsapp1.png"
+                    alt="WhatsApp"
+                    className="w-9 h-9 group-hover:scale-110 transition-transform"
+                  />
+                </a>
+
+                <a
+                  href="https://www.facebook.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-12 h-12 bg-white rounded-full flex items-center justify-center
+                             border border-gray-300 hover:bg-gray-100
+                             transition-all duration-300 group"
+                  aria-label="Follow us on Facebook"
+                >
+                  <Facebook className="w-6 h-6 text-blue-600 group-hover:scale-110 transition-transform" />
                 </a>
               </div>
             </div>
@@ -333,7 +353,7 @@ function App() {
 
             <div className="flex space-x-6">
               <a
-                href="https://wa.me/27677778179"
+                href="https://wa.me/27662222656"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center space-x-2 px-6 py-3 bg-green-600 hover:bg-green-700 rounded-lg transition-all transform hover:scale-105"
@@ -343,7 +363,7 @@ function App() {
               </a>
 
               <a
-                href="#"
+                href="https://www.facebook.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center space-x-2 px-6 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg transition-all transform hover:scale-105"
